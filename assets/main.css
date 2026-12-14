@@ -15,7 +15,7 @@
   --yel:#F0C94A;
   --sky:#8FD0EC;
   --plum:#5E2140;
-  --display-axes:"SOFT" 50,"WONK" 0;  /* Titel: SOFT 0 = kantig … 100 = ganz weich; WONK 0 = keine schiefen Buchstaben */
+  --display-axes:"SOFT" 0,"WONK" 0,"opsz" 72;  /* Titel: SOFT 0 = kantig … 100 = ganz weich; WONK 0 = keine schiefen Buchstaben; opsz 72 wie die ursprünglichen 72pt-Schnitte */
   --display:"Fraunces",Georgia,"Times New Roman",serif;  /* Titel */
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;  /* Fliesstext */
   --ease:cubic-bezier(.2,.7,.2,1);
