@@ -15,6 +15,7 @@
   --yel:#F0C94A;
   --sky:#8FD0EC;
   --plum:#5E2140;
+  --display-axes:"SOFT" 50,"WONK" 0;  /* Titel: SOFT 0 = kantig … 100 = ganz weich; WONK 0 = keine schiefen Buchstaben */
   --display:"Fraunces",Georgia,"Times New Roman",serif;  /* Titel */
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;  /* Fliesstext */
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -371,3 +372,6 @@ main{position:relative;z-index:1;background:var(--paper)}
   .hint::after,.chip.active::before{animation:none}
   .veil{display:none}
 }
+
+/* Titel-Schrift Fraunces: Weichheit und «wonky» Buchstaben (siehe --display-axes oben) */
+.logo,#name,.ov h2,.card h3,.tile h3,.a-at,.sec h2,.big,.r-title,.peek,.huge,.mail,.p-hero h1{font-variation-settings:var(--display-axes)}
